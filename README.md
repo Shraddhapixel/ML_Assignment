@@ -13,7 +13,7 @@ Positive class proportion: 0.1170.
 The dataset supports comparison of classifiers on mixed feature types and imbalanced labels. Duration is retained for retrospective prediction only.
 
 ## GitHub repository
-REPLACE_WITH_YOUR_GITHUB_URL
+https://github.com/Shraddhapixel/ML_Assignment
 
 ## Execution and preprocessing
 Install requirements and run the notebook in BITS Virtual Lab. Unknown values are treated as missing, duplicates removed, and an 80:20 stratified split uses seed 42. Median and mode imputation, scaling and one-hot encoding are fitted only on training data.
